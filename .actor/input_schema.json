@@ -1,0 +1,21 @@
+{
+  "title": "TopCV Job Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "keyword": {
+      "title": "Job keyword",
+      "type": "string",
+      "description": "Search keyword (e.g., python, data analyst, frontend).",
+      "default": "python",
+      "editor": "textfield"
+    },
+    "maxItems": {
+      "title": "Max jobs",
+      "type": "integer",
+      "default": 50,
+      "minimum": 1,
+      "maximum": 500
+    }
+  }
+}
