@@ -13,6 +13,7 @@
     "maxItems": {
       "title": "Max jobs",
       "type": "integer",
+      "description": "Maximum number of job listings to return.",
       "default": 50,
       "minimum": 1,
       "maximum": 500
