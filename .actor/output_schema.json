@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "TopCV Job Listings Output",
+  "properties": {
+    "jobs": {
+      "type": "string",
+      "title": "Scraped job listings dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

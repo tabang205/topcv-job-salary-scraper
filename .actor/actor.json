@@ -5,5 +5,6 @@
   "description": "Extracts structured Vietnam IT & business job listings, normalized VND/USD salary bands, company names, and locations from TopCV.",
   "version": "1.0",
   "buildTag": "latest",
+  "output": "./output_schema.json",
   "environmentVariables": {}
 }
